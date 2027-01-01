@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.cache/
+build/
+coverage/
+*.log
+*.local
+.DS_Store
+Thumbs.db
+
+# Android
+android/local.properties
+android/app/build/
+android/build/
+android/.gradle/
+android/.kotlin/
+android/captures/
+android/app/src/main/assets/public/
+*.keystore
+*.jks
+
+# iOS
+ios/App/Pods/
+ios/App/build/
+ios/App/App/public/
+*.xcuserstate
+DerivedData/

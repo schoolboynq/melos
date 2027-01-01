@@ -1,0 +1,31 @@
+{
+  "name": "Melos — Pan-Orthodox Chanter Studio",
+  "short_name": "Melos",
+  "description": "Offline Eastern Orthodox chant practice across Greek/Byzantine, Russian/Slavonic, Arabic/Antiochian, Romanian, Serbian, Bulgarian, Georgian, and Ukrainian traditions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#4a151b",
+  "theme_color": "#6a1b22",
+  "icons": [
+    {
+      "src": "./icons/melos-monogram.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
